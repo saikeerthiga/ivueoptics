@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
+  <defs>
+    <linearGradient id="elbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d223d"/>
+      <stop offset="100%" stop-color="#1d5f8c"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="300" rx="16" fill="url(#elbg)"/>
+  <polygon points="240,68 316,144 240,214 164,144" fill="rgba(255,255,255,0.12)" stroke="#7cc4fa" stroke-width="2"/>
+  <polygon points="240,94 290,144 240,188 190,144" fill="rgba(255,255,255,0.14)" stroke="#ffffff" stroke-width="2"/>
+  <g font-family="Plus Jakarta Sans, Segoe UI, sans-serif">
+    <text x="28" y="42" fill="#ffe194" font-size="11" font-weight="700" letter-spacing="1.6">TAB MARKER</text>
+    <text x="28" y="272" fill="#ffffff" font-size="23" font-weight="800">Elements &amp; Spex</text>
+    <text x="452" y="272" text-anchor="end" fill="#ffe8b0" font-size="12" font-weight="600">Needs Verification</text>
+  </g>
+</svg>

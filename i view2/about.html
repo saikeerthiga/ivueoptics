@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — OpticVue Optical Catalogue</title>
+  <meta name="description" content="Learn about our multi-brand optical products catalogue structure and Phase 1 Essilor brand coverage." />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body data-root="./" data-page="about">
+  <div id="site-header-mount"></div>
+
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="sep">&rsaquo;</span>
+        <span class="current">About Us</span>
+      </nav>
+    </div>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow eyebrow-light">About This Catalogue</span>
+        <h1>Structured Optical Product Discovery</h1>
+        <p>OpticVue Catalogue is designed as a clean, commercial multi-brand optical browsing experience — helping visitors move effortlessly from brand discovery to complete lens specifications and reference pricing.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-2">
+          <div class="verification-card">
+            <span class="badge badge-blue mb-2">Browsing Experience</span>
+            <h2>Brand &rarr; Category &rarr; Product &rarr; Details</h2>
+            <p class="text-muted">
+              Rather than presenting optical product specifications inside static brochures or slide decks, every lens coating and lens design is organized as an individual product page with clear feature cards, technical tables, and side-by-side comparison.
+            </p>
+            <p class="text-muted mb-0">
+              In Phase 1, <strong>Essilor</strong> is the featured available brand. The data architecture in <code>js/products.js</code> is ready for additional optical brands to be added later without redesigning the site.
+            </p>
+          </div>
+
+          <div class="verification-card">
+            <span class="badge badge-navy mb-2">Data Integrity</span>
+            <h2>Committed to Source Accuracy</h2>
+            <p class="text-muted">
+              Every consumer reference price (₹), product feature mapping, index option, DIA value, power range, RP+, and MAX CYL entry published on this site matches the supplied Essilor India reference summary verbatim.
+            </p>
+            <div class="info-callout info-callout-amber mt-2">
+              <strong>Strict Verification Policy:</strong> Any category or specification not supplied in the reference material (such as pricing for Stellest, Essentials, Elements &amp; Spex, Sunlease / Sunease, or Varilux XR Series power tables) is explicitly marked <strong>“Needs Verification”</strong> rather than estimated.
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-5">
+          <h2 class="section-title mb-3">Essilor Brand Highlights</h2>
+          <div class="highlights-grid">
+            <div class="highlight-card">
+              <div class="highlight-value">#1 Worldwide</div>
+              <p class="highlight-label">#1 in spectacle lenses worldwide (part of EssilorLuxottica)</p>
+            </div>
+            <div class="highlight-card">
+              <div class="highlight-value">170+ Years</div>
+              <p class="highlight-label">170+ years of research on visual health</p>
+            </div>
+            <div class="highlight-card">
+              <div class="highlight-value">1 Billion+</div>
+              <p class="highlight-label">1 billion+ possible combinations in a single lens</p>
+            </div>
+            <div class="highlight-card">
+              <div class="highlight-value">Superbrand</div>
+              <p class="highlight-label">Crizal recognized as a Superbrand in India for 10 consecutive years</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/renderer.js"></script>
+  <script src="js/search.js"></script>
+</body>
+</html>

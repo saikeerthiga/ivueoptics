@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crizal Lens Collection — Essilor | OpticVue Catalogue</title>
+  <meta name="description" content="Explore Crizal Prevencia, Crizal Sapphire HR, Crizal Rock, and Crizal Easy Pro with complete FSV pricing (₹), feature matrix, and power range tables." />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body data-root="../" data-page="categories">
+  <div id="site-header-mount"></div>
+
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span class="sep">&rsaquo;</span>
+        <a href="../brands/essilor.html">Essilor</a>
+        <span class="sep">&rsaquo;</span>
+        <span class="current">Crizal</span>
+      </nav>
+    </div>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-grid">
+        <div>
+          <span class="eyebrow eyebrow-light">Superbrand in India for 10 Consecutive Years</span>
+          <h1>Crizal Lens Collection</h1>
+          <p>
+            Explore all four Crizal coatings—Crizal Prevencia, Crizal Sapphire HR, Crizal Rock, and Crizal Easy Pro—complete with verified feature mappings, FSV Crizal Innovation Range consumer reference pricing (₹), and full stock power ranges.
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:12px;">
+            <a href="#products" class="btn btn-primary">View 4 Crizal Products</a>
+            <a href="#pricing" class="btn btn-outline-light">Pricing &amp; Power Ranges</a>
+          </div>
+        </div>
+        <div class="page-hero-media">
+          <img src="../assets/images/cat-crizal.svg" alt="Crizal Lens Collection" style="border-radius:12px;" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="products">
+      <div class="container">
+        <div class="anchor-tabs" aria-label="Page sections">
+          <a href="#products" class="anchor-tab active">Products (4)</a>
+          <a href="#feature-chart" class="anchor-tab">Feature Chart</a>
+          <a href="#pricing" class="anchor-tab">FSV Pricing (₹)</a>
+          <a href="#power-ranges" class="anchor-tab">Blue Protection Power Range</a>
+          <a href="#clear-power-range" class="anchor-tab">Crizal Clear Power Range</a>
+        </div>
+
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Individual Products</span>
+            <h2 class="section-title">Select a Crizal Coating</h2>
+            <p class="section-subtitle">
+              Each Crizal product is presented as an individual card. Click <strong>View Details</strong> to open its dedicated product page.
+            </p>
+          </div>
+          <a href="../search.html?category=crizal" class="btn btn-outline btn-sm">Filter Crizal by Index</a>
+        </div>
+
+        <div class="grid-4" data-render-products data-category="crizal"></div>
+      </div>
+    </section>
+
+    <!-- Crizal Feature Chart -->
+    <section class="section section-alt" id="feature-chart">
+      <div class="container">
+        <div data-render-table="crizal-matrix"></div>
+      </div>
+    </section>
+
+    <!-- FSV Crizal Innovation Range Pricing -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div data-render-table="fsv-crizal-pricing"></div>
+      </div>
+    </section>
+
+    <!-- Power Ranges -->
+    <section class="section section-alt" id="power-ranges">
+      <div class="container">
+        <div data-render-table="crizal-blue-power"></div>
+        <div id="clear-power-range" class="mt-4" data-render-table="crizal-clear-power"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="../js/products.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/renderer.js"></script>
+  <script src="../js/search.js"></script>
+</body>
+</html>

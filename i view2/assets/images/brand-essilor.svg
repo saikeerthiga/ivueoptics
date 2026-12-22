@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400">
+  <defs>
+    <linearGradient id="bgB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071a33"/>
+      <stop offset="60%" stop-color="#0f3466"/>
+      <stop offset="100%" stop-color="#0072ce"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="50%">
+      <stop offset="0%" stop-color="#8cd1ff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0072ce" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="560" height="400" rx="20" fill="url(#bgB)"/>
+  <circle cx="280" cy="190" r="170" fill="url(#halo)"/>
+  <!-- Overlapping spectacle lens optics -->
+  <circle cx="222" cy="182" r="96" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.72)" stroke-width="2.5"/>
+  <circle cx="338" cy="182" r="96" fill="rgba(124,196,250,0.14)" stroke="#7cc4fa" stroke-width="2.5"/>
+  <circle cx="280" cy="182" r="34" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.5)" stroke-width="1.5"/>
+  <path d="M150 132 A96 96 0 0 1 258 102" fill="none" stroke="#ffffff" stroke-opacity="0.6" stroke-width="5" stroke-linecap="round"/>
+  <path d="M300 100 A96 96 0 0 1 404 134" fill="none" stroke="#b8e3ff" stroke-opacity="0.5" stroke-width="4" stroke-linecap="round"/>
+  <!-- Bottom brand badge -->
+  <g font-family="Plus Jakarta Sans, Segoe UI, sans-serif" text-anchor="middle">
+    <text x="280" y="330" fill="#ffffff" font-size="34" font-weight="800" letter-spacing="-0.6">essilor</text>
+    <text x="280" y="356" fill="#9bd3ff" font-size="12" font-weight="600" letter-spacing="2.2">PART OF ESSILORLUXOTTICA</text>
+  </g>
+</svg>

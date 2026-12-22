@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>i vue optical — refer all brands</title>
+  <meta name="description" content="Discover premium optical lens brands, innovative technologies, verified feature charts, stock power ranges, and India consumer reference pricing." />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body data-root="./" data-page="home">
+  <div id="site-header-mount"></div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow eyebrow-light">Multi-Brand Optical Lens Catalogue</span>
+          <h1>Explore Advanced Optical Lens Solutions</h1>
+          <p class="hero-desc">
+            Discover premium optical lens brands, innovative technologies and detailed product information.
+          </p>
+          <div class="hero-actions">
+            <a href="#brands" class="btn btn-primary btn-lg">Explore Our Brands</a>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <div class="hero-metric-val">#1 Worldwide</div>
+              <div class="hero-metric-label">Essilor in spectacle lenses</div>
+            </div>
+            <div>
+              <div class="hero-metric-val">170+ Years</div>
+              <div class="hero-metric-label">Research on visual health</div>
+            </div>
+            <div>
+              <div class="hero-metric-val">1 Billion+</div>
+              <div class="hero-metric-label">Possible lens combinations</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-visual-card">
+            <img src="assets/images/hero-lens.svg" alt="Precision multi-layer optical lens illustration" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Explore Our Brands Section -->
+    <section class="section" id="brands">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Featured Brands</span>
+            <h2 class="section-title">Explore Our Brands</h2>
+            <p class="section-subtitle">
+              Browse curated optical lens brands in a structured, easy-to-navigate commercial catalogue.
+            </p>
+          </div>
+          <a href="search.html" class="btn btn-outline btn-sm">Search All Products</a>
+        </div>
+
+        <div class="brand-showcase-grid">
+          <!-- Available Brand: Essilor -->
+          <article class="brand-card-featured">
+            <div class="brand-card-media">
+              <img src="assets/images/brand-essilor.svg" alt="Essilor optical lenses brand showcase" />
+            </div>
+            <div class="brand-card-body">
+              <div class="brand-wordmark">
+                <img src="assets/images/essilor-logo.svg" alt="Essilor Logo" style="height:46px;width:auto;" />
+                <span class="badge badge-emerald" style="margin-left:auto;">Available Now</span>
+              </div>
+              <h3>Essilor</h3>
+              <p>
+                #1 in spectacle lenses worldwide and part of EssilorLuxottica. Explore Crizal coatings, Eyezen single-vision and digital-fatigue lenses, Varilux XR Series progressive lenses, and verified India consumer reference pricing (₹).
+              </p>
+              <div class="brand-pill-row">
+                <span class="badge badge-blue">9 Categories</span>
+                <span class="badge badge-blue">Crizal Coatings</span>
+                <span class="badge badge-blue">Eyezen Start Stock</span>
+                <span class="badge badge-navy">Varilux XR Series</span>
+              </div>
+              <div style="display:flex;flex-wrap:wrap;gap:12px;">
+                <a href="brands/essilor.html" class="btn btn-primary">Explore Products &rarr;</a>
+                <a href="categories/crizal.html" class="btn btn-outline">View Crizal Lineup</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Multi-brand scalability note (no invented brands) -->
+          <div class="brand-future-note">
+            <div>
+              <strong style="color:var(--navy-900);">Built for Multi-Brand Expansion:</strong>
+              Essilor is the first available brand in this catalogue phase. Additional optical brands can be added directly in <code>js/products.js</code> without changing the website structure or navigation.
+            </div>
+            <span class="badge badge-neutral">Phase 1 &bull; 1 Brand Active</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Essilor Products Preview -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Crizal Lens Collection</span>
+            <h2 class="section-title">Popular Crizal Coatings</h2>
+            <p class="section-subtitle">
+              Recognized as a Superbrand in India for 10 consecutive years. Select any coating to inspect full features, index pricing (₹), and power ranges.
+            </p>
+          </div>
+          <a href="categories/crizal.html" class="btn btn-outline btn-sm">View Full Crizal Tables &rarr;</a>
+        </div>
+
+        <div class="grid-4" data-render-products data-category="crizal"></div>
+      </div>
+    </section>
+
+    <!-- Brand Highlights & Recognition -->
+    <section class="section section-navy">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="eyebrow eyebrow-light">Essilor Highlights</span>
+          <h2 class="section-title">Innovation Backed by Heritage</h2>
+          <p class="section-subtitle">
+            Key milestones and recognitions highlighted in the supplied Essilor reference booklet.
+          </p>
+        </div>
+
+        <div class="highlights-grid">
+          <div class="highlight-card">
+            <div class="highlight-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <div class="highlight-value">#1 Worldwide</div>
+            <p class="highlight-label">#1 in spectacle lenses worldwide (part of EssilorLuxottica).</p>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+            </div>
+            <div class="highlight-value">170+ Years</div>
+            <p class="highlight-label">170+ years of research on visual health and optical design.</p>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+            </div>
+            <div class="highlight-value">1 Billion+</div>
+            <p class="highlight-label">1 billion+ possible lens combinations tailored to wearers.</p>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </div>
+            <div class="highlight-value">10 Years</div>
+            <p class="highlight-label">Crizal recognized as a Superbrand in India for 10 consecutive years.</p>
+          </div>
+        </div>
+
+        <div class="award-banner" style="background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.16);color:#fff;">
+          <div class="award-banner-content">
+            <div class="award-icon-box" style="background:rgba(246,201,69,0.16);">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+            </div>
+            <div>
+              <h4 style="color:#fff;">Silmo d'Or 2024 &amp; AI-Powered Varilux XR Series</h4>
+              <p style="color:rgba(255,255,255,0.78);">
+                Transitions Gen S won Silmo d'Or 2024 in the Vision category. Varilux XR Series is highlighted in the reference booklet as powered by Artificial Intelligence.
+              </p>
+            </div>
+          </div>
+          <a href="brands/essilor.html" class="btn btn-primary btn-sm">Explore Essilor</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tools CTA: Search -->
+    <section class="section">
+      <div class="container">
+        <div class="verification-card" style="background:linear-gradient(145deg,#f3f8ff 0%,#fff 100%);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:24px;">
+          <div>
+            <span class="badge badge-blue mb-2">Fast Lookup</span>
+            <h3>Search by Product, Category or Index</h3>
+            <p class="text-muted mb-0" style="max-width:640px;">
+              Quickly filter Essilor lenses across indices 1.50, 1.56, 1.59, 1.60, and 1.67 to jump directly to complete power ranges and consumer reference pricing.
+            </p>
+          </div>
+          <a href="search.html" class="btn btn-navy">Open Search Page &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/renderer.js"></script>
+  <script src="js/search.js"></script>
+</body>
+</html>

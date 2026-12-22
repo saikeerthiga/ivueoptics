@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360">
+  <defs>
+    <linearGradient id="p4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d294d"/>
+      <stop offset="100%" stop-color="#1982c4"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" rx="18" fill="url(#p4)"/>
+  <circle cx="240" cy="172" r="96" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+  <circle cx="240" cy="172" r="76" fill="rgba(255,255,255,0.16)" stroke="#ffffff" stroke-width="3"/>
+  <!-- Water droplet beading motif -->
+  <path d="M240 130 C240 130 264 162 264 180 A24 24 0 0 1 216 180 C216 162 240 130 240 130 Z" fill="rgba(168,228,255,0.35)" stroke="#ffffff" stroke-width="2.2"/>
+  <circle cx="232" cy="176" r="4" fill="#ffffff" fill-opacity="0.7"/>
+  <g font-family="Plus Jakarta Sans, Segoe UI, sans-serif" text-anchor="middle">
+    <text x="240" y="302" fill="#ffffff" font-size="22" font-weight="800">Crizal Easy Pro</text>
+    <text x="240" y="326" fill="#bceaff" font-size="11.5" font-weight="700" letter-spacing="1.6">EVERYDAY CLARITY &amp; BLUEUV</text>
+  </g>
+</svg>

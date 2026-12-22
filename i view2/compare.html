@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Compare Optical Products — OpticVue Catalogue</title>
+  <meta name="description" content="Compare any two Essilor lenses side-by-side across features, index availability, power range coverage, and India reference pricing (₹)." />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body data-root="./" data-page="compare">
+  <div id="site-header-mount"></div>
+
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="sep">&rsaquo;</span>
+        <a href="brands/essilor.html">Essilor</a>
+        <span class="sep">&rsaquo;</span>
+        <span class="current">Compare Products</span>
+      </nav>
+    </div>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow eyebrow-light">Product Comparison Tool</span>
+        <h1>Compare Two Optical Lenses</h1>
+        <p>Select any two available products to evaluate verified features, available indices, power range coverage, and consumer reference prices in ₹ (INR).</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="compare-selector-bar">
+          <div class="form-field">
+            <label for="compareSelectA">Product 1</label>
+            <select id="compareSelectA" class="form-select"></select>
+          </div>
+          <div class="compare-vs" aria-hidden="true">VS</div>
+          <div class="form-field">
+            <label for="compareSelectB">Product 2</label>
+            <select id="compareSelectB" class="form-select"></select>
+          </div>
+        </div>
+
+        <div id="compareTableMount"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/renderer.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/compare.js"></script>
+</body>
+</html>

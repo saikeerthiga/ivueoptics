@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360">
+  <defs>
+    <linearGradient id="p2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#062247"/>
+      <stop offset="55%" stop-color="#005ca9"/>
+      <stop offset="100%" stop-color="#1ca2e8"/>
+    </linearGradient>
+    <radialGradient id="p2g" cx="50%" cy="46%" r="50%">
+      <stop offset="0%" stop-color="#a8e4ff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0072ce" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="480" height="360" rx="18" fill="url(#p2)"/>
+  <circle cx="240" cy="172" r="145" fill="url(#p2g)"/>
+  <!-- 360 multi-angular arcs -->
+  <g fill="none" stroke="rgba(255,255,255,0.34)" stroke-width="1.6" stroke-dasharray="10 8">
+    <circle cx="240" cy="172" r="118"/>
+    <circle cx="240" cy="172" r="102"/>
+  </g>
+  <circle cx="240" cy="172" r="82" fill="rgba(255,255,255,0.18)" stroke="#ffffff" stroke-width="3"/>
+  <circle cx="240" cy="172" r="56" fill="rgba(255,255,255,0.08)" stroke="#a8e4ff" stroke-width="1.8"/>
+  <path d="M180 132 A78 78 0 0 1 286 108" fill="none" stroke="#ffffff" stroke-opacity="0.72" stroke-width="4.5" stroke-linecap="round"/>
+  <g font-family="Plus Jakarta Sans, Segoe UI, sans-serif" text-anchor="middle">
+    <text x="240" y="302" fill="#ffffff" font-size="22" font-weight="800">Crizal Sapphire HR</text>
+    <text x="240" y="326" fill="#bceaff" font-size="11.5" font-weight="700" letter-spacing="1.6">360° MULTI-ANGULAR TECHNOLOGY</text>
+  </g>
+</svg>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore Essilor Products — OpticVue Catalogue</title>
+  <meta name="description" content="Explore all 9 Essilor product categories: Crizal, Eyezen, Varilux, Stellest, Transitions Signature, Varilux Transitions, Essentials, Elements & Spex, and Sunlease." />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body data-root="../" data-page="brands">
+  <div id="site-header-mount"></div>
+
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span class="sep">&rsaquo;</span>
+        <span class="current">Essilor</span>
+      </nav>
+    </div>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-grid">
+        <div>
+          <span class="eyebrow eyebrow-light">Part of EssilorLuxottica &bull; #1 Worldwide</span>
+          <h1>Explore Essilor Products</h1>
+          <p>
+            Browse all 9 Essilor product categories referenced in the India booklet overview — including Crizal coatings, Eyezen single-vision lenses, Varilux XR Series, and reference tab markers preserved for complete catalogue coverage.
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:12px;">
+            <a href="#categories" class="btn btn-primary">Browse 9 Categories</a>
+            <a href="#reference-tables" class="btn btn-outline-light">Jump to Price &amp; Power Tables</a>
+          </div>
+        </div>
+        <div class="page-hero-media">
+          <img src="../assets/images/brand-essilor.svg" alt="Essilor Brand Visual" style="border-radius:12px;" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Identity & Highlights -->
+    <section class="section section-sm section-alt">
+      <div class="container">
+        <div class="highlights-grid">
+          <div class="highlight-card">
+            <div class="highlight-value">#1 Worldwide</div>
+            <p class="highlight-label">#1 in spectacle lenses worldwide (EssilorLuxottica)</p>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-value">170+ Years</div>
+            <p class="highlight-label">Research on visual health</p>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-value">1 Billion+</div>
+            <p class="highlight-label">Possible lens combinations</p>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-value">10 Years</div>
+            <p class="highlight-label">Crizal: Superbrand in India for 10 consecutive years</p>
+          </div>
+        </div>
+
+        <div class="award-banner">
+          <div class="award-banner-content">
+            <div class="award-icon-box">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </div>
+            <div>
+              <h4>Featured Recognition &amp; Reference Notes</h4>
+              <p>Transitions Gen S won <strong>Silmo d'Or 2024</strong> in the Vision category. Varilux XR Series is referenced as <strong>Powered by Artificial Intelligence</strong>. All reference prices are in <strong>₹ (INR)</strong>.</p>
+            </div>
+          </div>
+          <a href="../search.html" class="btn btn-navy btn-sm">Search Products</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- All 9 Categories Grid -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">All Essilor Collections</span>
+            <h2 class="section-title">Product Categories (9)</h2>
+            <p class="section-subtitle">
+              Select a category card below to open its dedicated product listing page. Collections without booklet details are clearly marked “Needs Verification”.
+            </p>
+          </div>
+          <a href="../categories/other-products.html" class="btn btn-outline btn-sm">View Other Collections Index</a>
+        </div>
+
+        <div class="grid-3" data-render-categories data-brand="essilor"></div>
+      </div>
+    </section>
+
+    <!-- Consolidated Quick Reference Tables -->
+    <section class="section section-alt" id="reference-tables">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Quick Reference</span>
+            <h2 class="section-title">Essilor Pricing &amp; Feature Overview</h2>
+            <p class="section-subtitle">
+              Verified consumer reference tables in ₹ (INR) from the supplied Essilor India booklet summary.
+            </p>
+          </div>
+          <a href="../categories/crizal.html#power-ranges" class="btn btn-primary btn-sm">View Full Power Ranges &rarr;</a>
+        </div>
+
+        <div data-render-table="fsv-crizal-pricing"></div>
+        <div data-render-table="eyezen-pricing"></div>
+        <div data-render-table="crizal-matrix"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="../js/products.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/renderer.js"></script>
+  <script src="../js/search.js"></script>
+</body>
+</html>

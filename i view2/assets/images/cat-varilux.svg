@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
+  <defs>
+    <linearGradient id="vbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071529"/>
+      <stop offset="55%" stop-color="#153566"/>
+      <stop offset="100%" stop-color="#2b6cb0"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="300" rx="16" fill="url(#vbg)"/>
+  <!-- Progressive optical wave zones -->
+  <path d="M60 195 C140 95, 220 220, 310 115 C360 58, 405 110, 425 90" fill="none" stroke="#7cc4fa" stroke-width="3" stroke-linecap="round"/>
+  <path d="M60 225 C145 140, 235 235, 325 145 C372 98, 405 140, 425 125" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="155" cy="145" r="24" fill="rgba(124,196,250,0.2)" stroke="#ffffff" stroke-width="1.8"/>
+  <circle cx="248" cy="168" r="18" fill="rgba(255,255,255,0.16)" stroke="#a6dbff" stroke-width="1.6"/>
+  <circle cx="332" cy="108" r="28" fill="rgba(0,163,196,0.28)" stroke="#ffffff" stroke-width="2"/>
+  <g font-family="Plus Jakarta Sans, Segoe UI, sans-serif">
+    <text x="28" y="42" fill="#9bd3ff" font-size="11" font-weight="700" letter-spacing="1.6">POWERED BY AI</text>
+    <text x="28" y="272" fill="#ffffff" font-size="24" font-weight="800">Varilux</text>
+    <text x="452" y="272" text-anchor="end" fill="#c7e6ff" font-size="12" font-weight="600">XR Series</text>
+  </g>
+</svg>

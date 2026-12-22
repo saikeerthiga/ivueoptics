@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b2447"/>
+      <stop offset="100%" stop-color="#0072ce"/>
+    </linearGradient>
+    <linearGradient id="gl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#7cc4fa" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="300" rx="16" fill="url(#cbg)"/>
+  <!-- Stacked coating layers -->
+  <g transform="translate(240,148)">
+    <ellipse cx="0" cy="48" rx="126" ry="30" fill="rgba(0,0,0,0.22)"/>
+    <ellipse cx="0" cy="30" rx="120" ry="28" fill="rgba(255,255,255,0.12)" stroke="#7cc4fa" stroke-width="1.5"/>
+    <ellipse cx="0" cy="14" rx="120" ry="28" fill="rgba(124,196,250,0.2)" stroke="#a6dbff" stroke-width="1.5"/>
+    <ellipse cx="0" cy="-2" rx="120" ry="28" fill="rgba(255,255,255,0.24)" stroke="#ffffff" stroke-width="2"/>
+    <ellipse cx="0" cy="-18" rx="112" ry="25" fill="url(#gl)" stroke="#ffffff" stroke-width="2"/>
+  </g>
+  <g font-family="Plus Jakarta Sans, Segoe UI, sans-serif">
+    <text x="28" y="42" fill="#a6dbff" font-size="11" font-weight="700" letter-spacing="1.6">SUPERBRAND • 10 YEARS</text>
+    <text x="28" y="272" fill="#ffffff" font-size="24" font-weight="800">Crizal</text>
+    <text x="452" y="272" text-anchor="end" fill="#c7e6ff" font-size="12" font-weight="600">4 Coatings</text>
+  </g>
+</svg>

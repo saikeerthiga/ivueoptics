@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Search Optical Catalogue — OpticVue</title>
+  <meta name="description" content="Search and filter optical lens products by product name, brand, category, or lens index (1.50 to 1.67)." />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body data-root="./" data-page="search">
+  <div id="site-header-mount"></div>
+
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="sep">&rsaquo;</span>
+        <span class="current">Search</span>
+      </nav>
+    </div>
+  </div>
+
+  <main>
+    <section class="page-hero" style="padding-bottom:76px;">
+      <div class="container">
+        <span class="eyebrow eyebrow-light">Catalogue Finder</span>
+        <h1>Search Optical Products</h1>
+        <p>Filter products by name, brand, category, feature keywords, or lens refractive index (1.50, 1.56, 1.59, 1.60, 1.67).</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="search-panel">
+          <div class="search-controls">
+            <div class="form-field form-field-query">
+              <label for="pageSearchQuery">Keyword</label>
+              <input type="search" id="pageSearchQuery" class="form-input" placeholder="Search Crizal, Eyezen, Varilux, BlueUV, AI…" />
+            </div>
+            <div class="form-field">
+              <label for="pageSearchBrand">Brand</label>
+              <select id="pageSearchBrand" class="form-select"></select>
+            </div>
+            <div class="form-field">
+              <label for="pageSearchCategory">Category</label>
+              <select id="pageSearchCategory" class="form-select"></select>
+            </div>
+            <div class="form-field">
+              <label for="pageSearchIndex">Index</label>
+              <select id="pageSearchIndex" class="form-select">
+                <option value="all">All Indices</option>
+                <option value="1.50">1.50</option>
+                <option value="1.56">1.56</option>
+                <option value="1.59">1.59</option>
+                <option value="1.60">1.60</option>
+                <option value="1.67">1.67</option>
+              </select>
+            </div>
+            <button type="button" id="pageSearchReset" class="btn btn-outline" style="height:44px;">Reset</button>
+          </div>
+        </div>
+
+        <div class="flex-between mb-3">
+          <h2 class="section-title mb-0" style="font-size:1.5rem;">Matching Products</h2>
+          <span class="badge badge-blue" id="pageSearchCount">0 products found</span>
+        </div>
+
+        <div class="grid-3" id="pageSearchResults"></div>
+
+        <div id="pageSearchCategoriesSection" class="mt-5" style="display:none;">
+          <h2 class="section-title mb-3" style="font-size:1.45rem;">Matching Categories</h2>
+          <div class="grid-3" id="pageSearchCategories"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/renderer.js"></script>
+  <script src="js/search.js"></script>
+</body>
+</html>
